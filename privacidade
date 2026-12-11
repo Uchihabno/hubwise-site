@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade · HubWise Books</title>
+<style>
+  :root { --navy:#101522; --blue:#4F6BFF; --muted:#5B6476; }
+  body { margin:0; font-family: Montserrat, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:#1b2030; background:#f6f7fb; line-height:1.6; }
+  header { background:var(--navy); color:#fff; padding:28px 20px; }
+  header h1 { margin:0; font-size:1.5rem; }
+  header p { margin:4px 0 0; color:#A5ADBD; }
+  main { max-width:760px; margin:0 auto; padding:24px 20px 48px; }
+  h2 { font-size:1.15rem; margin-top:2rem; color:var(--navy); }
+  a { color:var(--blue); }
+  .meta { color:var(--muted); font-size:.9rem; }
+  ul { padding-left:1.2rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>HubWise Books</h1>
+  <p>Política de Privacidade</p>
+</header>
+<main>
+  <p class="meta">Última atualização: 11 de dezembro de 2026</p>
+
+  <p>O HubWise Books transforma livros digitais (PDF, EPUB e TXT) em áudio, com uma voz gerada no próprio celular. Esta política explica, de forma simples, o que acontece com as suas informações quando você usa o app.</p>
+
+  <h2>Resumo</h2>
+  <ul>
+    <li>O app <strong>não coleta</strong> dados pessoais e <strong>não envia</strong> seus livros para nenhum servidor.</li>
+    <li>A voz é gerada <strong>no seu celular</strong>, sem internet.</li>
+    <li>Não há anúncios, rastreadores, cadastro ou login.</li>
+  </ul>
+
+  <h2>O que fica guardado no seu celular</h2>
+  <ul>
+    <li>Os livros que você importa (o texto extraído e a capa).</li>
+    <li>A sua biblioteca: títulos, autores, status de leitura, favoritos e o progresso de cada livro.</li>
+    <li>Suas preferências (voz, velocidade, tema, tamanho da letra), o nome que você escolher para a saudação do app (opcional) e o dicionário de pronúncia.</li>
+    <li>O tempo ouvido por dia, usado só para as estatísticas que aparecem no seu Perfil.</li>
+  </ul>
+  <p>Essas informações ficam apenas no armazenamento do app, no seu aparelho. Ao desinstalar o app, elas são apagadas do aparelho (uma cópia pode continuar no backup do Google, se ele estiver ligado; veja abaixo).</p>
+
+  <h2>Backup do Android</h2>
+  <p>Se o backup do Google estiver ligado no seu celular, o próprio Android pode copiar para a sua conta Google a biblioteca, o progresso, as preferências, o dicionário de pronúncia e as estatísticas de tempo ouvido, para recuperá-los num celular novo. Os textos dos livros, as capas e a voz <strong>não</strong> entram nesse backup. Esse serviço é do Google e segue a política de privacidade do Google; você pode desligá-lo nas configurações do celular.</p>
+
+  <h2>Permissões</h2>
+  <ul>
+    <li><strong>Arquivos:</strong> o app só lê o arquivo que você escolhe ao importar um livro ou uma capa, pelo seletor do próprio Android.</li>
+    <li><strong>Reprodução em segundo plano:</strong> para continuar a leitura com a tela apagada e mostrar os controles do player na notificação e na tela de bloqueio.</li>
+  </ul>
+  <p>O app <strong>não pede acesso à internet</strong>. As permissões técnicas de estado da rede, de manter o aparelho ativo durante uma tarefa e de reinício do aparelho vêm da biblioteca do Android que organiza tarefas em segundo plano (a importação de livros) e não são usadas para enviar dados.</p>
+
+  <h2>Compartilhamento de dados</h2>
+  <p>O HubWise Books não vende, não compartilha e não transfere informações a terceiros.</p>
+
+  <h2>Crianças</h2>
+  <p>O app não é direcionado a crianças e não coleta dados de ninguém, inclusive de crianças.</p>
+
+  <h2>Seus direitos (LGPD)</h2>
+  <p>Como o app não coleta dados pessoais nem os envia a servidores, não mantemos informações suas. Você pode apagar tudo a qualquer momento removendo os livros no app ou desinstalando-o. Em caso de dúvidas, fale conosco pelo e-mail abaixo.</p>
+
+  <h2>Mudanças nesta política</h2>
+  <p>Se esta política mudar, a nova versão será publicada nesta página, com a data de atualização.</p>
+
+  <h2>Contato</h2>
+  <p>HubWise Books · <a href="mailto:suporte@hubwise.app.br">suporte@hubwise.app.br</a></p>
+</main>
+</body>
+</html>
